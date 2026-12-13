@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UKOS — ściąga Bash</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Ściąga Bash</h1>
+  </header>
+
+  <nav class="main-nav" aria-label="Nawigacja stron">
+    <a href="../index.html">Strona główna</a>
+    <a href="git.html">Git</a>
+    <a href="dotnet-cli.html">.NET CLI</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Praca z terminalem</h2>
+      <p>Bash pozwala wykonywać polecenia i automatyzować zadania w terminalu.</p>
+      <ul class="topic-list">
+        <li>Zawsze sprawdź bieżący katalog.</li>
+        <li>Przemyśl polecenia modyfikujące lub usuwające pliki.</li>
+        <li>Przed operacjami na wielu plikach użyj podglądu dopasowanych nazw.</li>
+      </ul>
+      <p class="info-note">Polecenie <code>rm</code> usuwa pliki bez przenoszenia ich do kosza. Przed wykonaniem sprawdź bieżący katalog i nazwę pliku.</p>
+    </section>
+
+    <section>
+      <h2>Najczęściej używane polecenia</h2>
+      <div class="table-scroll">
+        <table class="command-table">
+          <caption>Podstawowe polecenia Bash</caption>
+          <thead>
+            <tr>
+              <th scope="col">Polecenie</th>
+              <th scope="col">Przykład</th>
+              <th scope="col">Opis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>pwd</code></td><td><code>pwd</code></td><td>Wyświetla bieżący katalog.</td></tr>
+            <tr><td><code>ls</code></td><td><code>ls -la</code></td><td>Lista plików i katalogów.</td></tr>
+            <tr><td><code>cd</code></td><td><code>cd docs</code></td><td>Zmienia bieżący katalog.</td></tr>
+            <tr><td><code>mkdir</code></td><td><code>mkdir pages</code></td><td>Tworzy katalog.</td></tr>
+            <tr><td><code>touch</code></td><td><code>touch index.html</code></td><td>Tworzy pusty plik lub aktualizuje jego znaczniki czasu.</td></tr>
+            <tr><td><code>cp</code></td><td><code>cp a.txt b.txt</code></td><td>Kopiuje plik.</td></tr>
+            <tr><td><code>mv</code></td><td><code>mv old.txt new.txt</code></td><td>Przenosi lub zmienia nazwę pliku.</td></tr>
+            <tr><td><code>rm</code></td><td><code>rm old.txt</code></td><td>Usuwa plik bez użycia kosza.</td></tr>
+            <tr><td><code>cat</code></td><td><code>cat README.md</code></td><td>Wyświetla zawartość pliku.</td></tr>
+            <tr><td><code>clear</code></td><td><code>clear</code></td><td>Czyści ekran terminala.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Materiały</h2>
+      <ul class="link-list">
+        <li><a href="../docs/ukos/bash.md">Oryginalny dokument Markdown</a></li>
+        <li><a href="https://www.gnu.org/software/bash/manual/">GNU Bash Manual</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="../index.html">Powrót do strony głównej</a></p>
+  </footer>
+</body>
+</html>

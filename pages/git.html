@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WARP — ściąga Git</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Ściąga Git</h1>
+  </header>
+
+  <nav class="main-nav" aria-label="Nawigacja stron">
+    <a href="../index.html">Strona główna</a>
+    <a href="bash.html">Bash</a>
+    <a href="dotnet-cli.html">.NET CLI</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Podstawowe polecenia</h2>
+      <div class="table-scroll">
+        <table class="command-table">
+          <caption>Najczęściej używane polecenia Git</caption>
+          <thead>
+            <tr>
+              <th scope="col">Polecenie</th>
+              <th scope="col">Przykład</th>
+              <th scope="col">Opis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>git clone</code></td><td><code>git clone URL</code></td><td>Klonuje repozytorium.</td></tr>
+            <tr><td><code>git status</code></td><td><code>git status</code></td><td>Pokazuje stan plików i brancha.</td></tr>
+            <tr><td><code>git add</code></td><td><code>git add index.html</code></td><td>Dodaje zmiany do commita.</td></tr>
+            <tr><td><code>git commit</code></td><td><code>git commit -m "opis"</code></td><td>Zapisuje zatwierdzony zestaw zmian.</td></tr>
+            <tr><td><code>git push</code></td><td><code>git push origin main</code></td><td>Wysyła zmiany do zdalnego repozytorium.</td></tr>
+            <tr><td><code>git pull</code></td><td><code>git pull --ff-only origin main</code></td><td>Pobiera i scala zmiany w trybie fast-forward.</td></tr>
+            <tr><td><code>git fetch</code></td><td><code>git fetch origin</code></td><td>Pobiera informacje o zdalnych gałęziach.</td></tr>
+            <tr><td><code>git branch</code></td><td><code>git branch -a</code></td><td>Wyświetla lokalne i zdalne gałęzie.</td></tr>
+            <tr><td><code>git switch</code></td><td><code>git switch feature/html-git</code></td><td>Przechodzi na wskazany branch.</td></tr>
+            <tr><td><code>git log</code></td><td><code>git log --oneline -5</code></td><td>Wyświetla skróconą historię commitów.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Procedura pracy nad zmianą</h2>
+      <ol class="steps">
+        <li>Synchronizacja — pobierz aktualny <code>main</code>.</li>
+        <li>Branch — utwórz osobną gałąź dla zadania.</li>
+        <li>Zmiana — edytuj pliki i sprawdzaj wynik.</li>
+        <li>Commit — zatwierdź spójną zmianę z opisowym komunikatem.</li>
+        <li>Push — wyślij branch do GitHuba.</li>
+        <li>PR — utwórz Pull Request i przeprowadź review.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Materiały</h2>
+      <ul class="link-list">
+        <li><a href="../docs/warp/git.md">Oryginalny dokument Markdown</a></li>
+        <li><a href="https://git-scm.com/docs">Oficjalna dokumentacja Git</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="../index.html">Powrót do strony głównej</a></p>
+  </footer>
+</body>
+</html>

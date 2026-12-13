@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRG1 — ściąga .NET CLI</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Ściąga .NET CLI</h1>
+  </header>
+
+  <nav class="main-nav" aria-label="Nawigacja stron">
+    <a href="../index.html">Strona główna</a>
+    <a href="bash.html">Bash</a>
+    <a href="git.html">Git</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Podstawowe polecenia</h2>
+      <div class="table-scroll">
+        <table class="command-table">
+          <caption>Polecenia wiersza .NET CLI</caption>
+          <thead>
+            <tr>
+              <th scope="col">Polecenie</th>
+              <th scope="col">Przykład</th>
+              <th scope="col">Opis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><code>dotnet --version</code></td><td><code>dotnet --version</code></td><td>Wyświetla bieżącą wersję SDK.</td></tr>
+            <tr><td><code>dotnet --list-sdks</code></td><td><code>dotnet --list-sdks</code></td><td>Lista zainstalowanych SDK .NET.</td></tr>
+            <tr><td><code>dotnet new list</code></td><td><code>dotnet new list</code></td><td>Lista dostępnych szablonów projektów.</td></tr>
+            <tr><td><code>dotnet new console</code></td><td><code>dotnet new console</code></td><td>Tworzy nowy projekt konsolowy.</td></tr>
+            <tr><td><code>dotnet restore</code></td><td><code>dotnet restore</code></td><td>Pobiera zależności projektu.</td></tr>
+            <tr><td><code>dotnet build</code></td><td><code>dotnet build</code></td><td>Kompiluje projekt.</td></tr>
+            <tr><td><code>dotnet run</code></td><td><code>dotnet run</code></td><td>Buduje i uruchamia projekt.</td></tr>
+            <tr><td><code>dotnet clean</code></td><td><code>dotnet clean</code></td><td>Usuwa artefakty kompilacji.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Utworzenie i uruchomienie aplikacji</h2>
+      <pre><code>mkdir HelloDotNet
+cd HelloDotNet
+dotnet new console
+dotnet restore
+dotnet build
+dotnet run
+dotnet clean</code></pre>
+    </section>
+
+    <section>
+      <h2>Materiały</h2>
+      <ul class="link-list">
+        <li><a href="../docs/prg1/dotnet-cli.md">Oryginalny dokument Markdown</a></li>
+        <li><a href="https://learn.microsoft.com/dotnet/core/tools/">Oficjalna dokumentacja .NET CLI</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="../index.html">Powrót do strony głównej</a></p>
+  </footer>
+</body>
+</html>
